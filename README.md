@@ -35,11 +35,11 @@ header and footer
 </div>
 
 **[📰 Recent activity](https://github.com/ShawnXxy)**
+* #️⃣ Closed [#112 fix(device-acceptance): DeviceReceiptSigner throws RangeError on physical HarmonyOS due to buffer.byteOffset](https://github.com/OrcaSQL-Workbench/ArkDB/issues/112) in [OrcaSQL-Workbench/ArkDB](https://github.com/OrcaSQL-Workbench/ArkDB)
 * #️⃣ Closed [#111 fix(mysql-device-acceptance): SELECT SLEEP(10), 1 returns row (1, 1) instead of error 1317 on MySQL 8.4 KILL QUERY](https://github.com/OrcaSQL-Workbench/ArkDB/issues/111) in [OrcaSQL-Workbench/ArkDB](https://github.com/OrcaSQL-Workbench/ArkDB)
 * #️⃣ Opened [#112 fix(device-acceptance): DeviceReceiptSigner throws RangeError on physical HarmonyOS due to buffer.byteOffset](https://github.com/OrcaSQL-Workbench/ArkDB/issues/112) in [OrcaSQL-Workbench/ArkDB](https://github.com/OrcaSQL-Workbench/ArkDB)
 * #️⃣ Opened [#111 fix(mysql-device-acceptance): SELECT SLEEP(10), 1 returns row (1, 1) instead of error 1317 on MySQL 8.4 KILL QUERY](https://github.com/OrcaSQL-Workbench/ArkDB/issues/111) in [OrcaSQL-Workbench/ArkDB](https://github.com/OrcaSQL-Workbench/ArkDB)
 * ⏺️ Created new branch shawnxxy-collapsible-driver-nav in [OrcaSQL-Workbench/orcasql-workbench.github.io](https://github.com/OrcaSQL-Workbench/orcasql-workbench.github.io)
-* ⏺️ Created new branch docs/arkdb-pgsql-1-0-0 in [OrcaSQL-Workbench/orcasql-workbench.github.io](https://github.com/OrcaSQL-Workbench/orcasql-workbench.github.io)
 
 
 <div align="center">
