@@ -35,11 +35,11 @@ header and footer
 </div>
 
 **[📰 Recent activity](https://github.com/ShawnXxy)**
+* ⏺️ Created new branch shawnxxy-fix-mysql-cancellation-probe in [OrcaSQL-Workbench/ArkDB](https://github.com/OrcaSQL-Workbench/ArkDB)
+* ⏺️ Created new branch shawnxxy-issue-112-receipt-signer in [OrcaSQL-Workbench/ArkDB](https://github.com/OrcaSQL-Workbench/ArkDB)
+* 💬 Commented on [#81 feat(release): upgrade local APP release toolchain pin to SDK 26](https://github.com/ShawnXxy/OrcaSQLWorkbench/issues/81) from [ShawnXxy/OrcaSQLWorkbench](https://github.com/ShawnXxy/OrcaSQLWorkbench)
 * ⏺️ Created new branch feat/upgrade-local-release-sdk-26 in [ShawnXxy/OrcaSQLWorkbench](https://github.com/ShawnXxy/OrcaSQLWorkbench)
 * #️⃣ Closed [#112 fix(device-acceptance): DeviceReceiptSigner throws RangeError on physical HarmonyOS due to buffer.byteOffset](https://github.com/OrcaSQL-Workbench/ArkDB/issues/112) in [OrcaSQL-Workbench/ArkDB](https://github.com/OrcaSQL-Workbench/ArkDB)
-* #️⃣ Closed [#111 fix(mysql-device-acceptance): SELECT SLEEP(10), 1 returns row (1, 1) instead of error 1317 on MySQL 8.4 KILL QUERY](https://github.com/OrcaSQL-Workbench/ArkDB/issues/111) in [OrcaSQL-Workbench/ArkDB](https://github.com/OrcaSQL-Workbench/ArkDB)
-* #️⃣ Opened [#112 fix(device-acceptance): DeviceReceiptSigner throws RangeError on physical HarmonyOS due to buffer.byteOffset](https://github.com/OrcaSQL-Workbench/ArkDB/issues/112) in [OrcaSQL-Workbench/ArkDB](https://github.com/OrcaSQL-Workbench/ArkDB)
-* #️⃣ Opened [#111 fix(mysql-device-acceptance): SELECT SLEEP(10), 1 returns row (1, 1) instead of error 1317 on MySQL 8.4 KILL QUERY](https://github.com/OrcaSQL-Workbench/ArkDB/issues/111) in [OrcaSQL-Workbench/ArkDB](https://github.com/OrcaSQL-Workbench/ArkDB)
 
 
 <div align="center">
