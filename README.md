@@ -35,11 +35,11 @@ header and footer
 </div>
 
 **[📰 Recent activity](https://github.com/ShawnXxy)**
+* 🌟 Starred [adavak/CNWoW_Patcher](https://github.com/adavak/CNWoW_Patcher)
 * #️⃣ Opened [#2 [BUG] v1276 版本界面大改之后显示不兼容](https://github.com/Nicconicc/MangUI/issues/2) in [Nicconicc/MangUI](https://github.com/Nicconicc/MangUI)
 * 🌟 Starred [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
 * ⏺️ Created new branch feat/public-release-automation in [ShawnXxy/OrcaSQLWorkbench](https://github.com/ShawnXxy/OrcaSQLWorkbench)
 * ⏺️ Created new branch shawnxxy-fix-mysql-cancellation-probe in [OrcaSQL-Workbench/ArkDB](https://github.com/OrcaSQL-Workbench/ArkDB)
-* ⏺️ Created new branch shawnxxy-issue-112-receipt-signer in [OrcaSQL-Workbench/ArkDB](https://github.com/OrcaSQL-Workbench/ArkDB)
 
 
 <div align="center">
