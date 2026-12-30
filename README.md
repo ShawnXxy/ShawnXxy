@@ -35,11 +35,11 @@ header and footer
 </div>
 
 **[📰 Recent activity](https://github.com/ShawnXxy)**
+* 🌟 Starred [strawberry-wow-forever/raid-handbook](https://github.com/strawberry-wow-forever/raid-handbook)
 * 🌟 Starred [adavak/CNWoW_Patcher](https://github.com/adavak/CNWoW_Patcher)
 * #️⃣ Opened [#2 [BUG] v1276 版本界面大改之后显示不兼容](https://github.com/Nicconicc/MangUI/issues/2) in [Nicconicc/MangUI](https://github.com/Nicconicc/MangUI)
 * 🌟 Starred [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
 * 💬 Commented on [#81 feat(release): upgrade local APP release toolchain pin to SDK 26](https://github.com/ShawnXxy/OrcaSQLWorkbench/issues/81) from [ShawnXxy/OrcaSQLWorkbench](https://github.com/ShawnXxy/OrcaSQLWorkbench)
-* ⏺️ Created new branch feat/upgrade-local-release-sdk-26 in [ShawnXxy/OrcaSQLWorkbench](https://github.com/ShawnXxy/OrcaSQLWorkbench)
 
 
 <div align="center">
